@@ -1,10 +1,21 @@
 # Hardware reference photos
 
-These owner-supplied photos document the LoRa Ra-02 modules and the ESP32 transmitter/receiver prototype used while assembling and checking the wiring.
+These photos were supplied by the project owner. They document the LoRa Ra-02 modules and the assembled ESP32 transmitter/receiver prototypes used while checking the wiring. The repository copies are resized for convenient viewing.
 
-- ra02-module-front.jpeg
-- ra02-module-pins.jpeg
-- esp1-transmitter.jpeg
-- esp2-receiver.jpeg
+## LoRa Ra-02 modules
 
-The photo labels and the pin table in ../WIRING.md should be checked against the exact board revisions before rewiring.
+### Front
+![Front of the LoRa Ra-02 module](ra02-module-front.jpeg)
+
+### Pin labels
+![Pin labels on the LoRa Ra-02 module](ra02-module-pins.jpeg)
+
+## ESP32 nodes
+
+### ESP1 transmitter
+![ESP32 transmitter prototype](esp1-transmitter.jpeg)
+
+### ESP2 receiver
+![ESP32 receiver prototype](esp2-receiver.jpeg)
+
+Use the pin table in [WIRING.md](../WIRING.md) for the documented connections. Board labels can vary by revision, so check the labels on your own modules before rewiring.
